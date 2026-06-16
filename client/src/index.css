@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-void text-ghost font-body;
+    overflow-x: hidden;
+  }
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: #0A0A1F; }
+  ::-webkit-scrollbar-thumb { background: rgba(0,245,255,0.27); border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: rgba(0,245,255,0.53); }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-glass/60 border border-cyan/10 rounded-2xl;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4), inset 0 1px 0 rgba(0,245,255,0.05);
+  }
+  .neon-btn {
+    @apply relative px-6 py-3 font-display font-semibold text-sm tracking-widest uppercase
+           rounded-lg overflow-hidden transition-all duration-300
+           bg-neon-gradient text-void;
+    box-shadow: 0 0 20px rgba(0,245,255,0.3);
+  }
+  .neon-btn:hover { box-shadow: 0 0 40px rgba(0,245,255,0.6); transform: translateY(-2px); }
+  .neon-btn-outline {
+    @apply relative px-6 py-3 font-display font-semibold text-sm tracking-widest uppercase
+           rounded-lg border border-cyan/50 text-cyan bg-transparent
+           transition-all duration-300;
+  }
+  .neon-btn-outline:hover {
+    @apply bg-cyan/10 border-cyan;
+    box-shadow: 0 0 20px rgba(0,245,255,0.2);
+  }
+  .input-field {
+    @apply w-full bg-glass/50 border border-dim/50 rounded-xl px-4 py-3
+           text-ghost placeholder-muted/50 font-body text-sm
+           focus:outline-none focus:border-cyan/70 focus:ring-1 focus:ring-cyan/30
+           transition-all duration-200;
+  }
+  .section-label {
+    @apply font-mono text-xs tracking-widest uppercase text-cyan/70;
+  }
+  .glow-text {
+    @apply text-cyan;
+    animation: glow 2s ease-in-out infinite alternate;
+  }
+  .grid-bg {
+    background-image: linear-gradient(rgba(0,245,255,0.03) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(0,245,255,0.03) 1px, transparent 1px);
+    background-size: 50px 50px;
+  }
+}
+
+/* Navbar glass blur utility used inline */
+.nav-glass {
+  background: rgba(5,5,16,0.9);
+  backdrop-filter: blur(12px);
+}
+
+/* RTL support */
+[dir="rtl"] .font-display { letter-spacing: 0; }
+[dir="rtl"] .section-label { letter-spacing: 0.1em; }

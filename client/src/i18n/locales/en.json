@@ -1,0 +1,167 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "howItWorks": "How It Works",
+    "portfolio": "Portfolio",
+    "contact": "Contact",
+    "login": "Login",
+    "getStarted": "Get Started",
+    "dashboard": "Dashboard",
+    "logout": "Logout"
+  },
+  "hero": {
+    "badge": "Digital Presence Reimagined",
+    "title1": "We Build",
+    "title2": "Digital Worlds",
+    "title3": "For Brands",
+    "subtitle": "Premium website creation and management for businesses that demand excellence. Your brand deserves a digital home that commands attention.",
+    "cta1": "Request a Quote",
+    "cta2": "See Our Work",
+    "stat1": "Sites Launched",
+    "stat2": "Uptime",
+    "stat3": "Support"
+  },
+  "services": {
+    "badge": "What We Offer",
+    "title": "Everything Your Brand Needs Online",
+    "subtitle": "From domain to deployment — we handle every pixel, every line of code, and every update. You focus on your business.",
+    "items": {
+      "design": { "title": "Custom Design", "desc": "Unique, brand-aligned designs crafted from scratch. No templates, no compromises — just pure visual identity." },
+      "domain": { "title": "Domain & Hosting", "desc": "We secure your perfect domain and manage hosting on enterprise-grade infrastructure with 99.9% uptime." },
+      "management": { "title": "Full Management", "desc": "We handle updates, security patches, content changes, and technical maintenance — all year round." },
+      "seo": { "title": "SEO Optimization", "desc": "Built to rank. Every site we deliver is optimized for search engines from day one." },
+      "support": { "title": "Dedicated Support", "desc": "Real humans, real answers. Submit a ticket anytime and get a response from our team fast." },
+      "security": { "title": "SSL & Security", "desc": "Full SSL certificates, firewall protection, and regular security audits to keep your site safe." }
+    }
+  },
+  "howItWorks": {
+    "badge": "The Process",
+    "title": "From Vision to Live Site",
+    "subtitle": "A streamlined 5-step process that turns your business needs into a powerful digital presence.",
+    "steps": {
+      "1": { "title": "Request a Quote", "desc": "Fill out our quote form with your business details, goals, and vision. We'll review and respond within 24 hours — no waiting, no gatekeeping." },
+      "2": { "title": "Discovery Call", "desc": "We dive deep into your brand, audience, and goals to craft a tailored website strategy built specifically around your business." },
+      "3": { "title": "Design & Build", "desc": "Our team designs and develops your custom site from scratch. You review and approve every stage before we move forward." },
+      "4": { "title": "Launch & Go Live", "desc": "We deploy your site on your custom domain with SSL, SEO, and performance optimizations all locked in and ready." },
+      "5": { "title": "Ongoing Management", "desc": "We manage everything — updates, security, content changes — while you track every detail live in your personal dashboard." }
+    }
+  },
+  "contact": {
+    "badge": "Get In Touch",
+    "title": "Ready to Build Your Digital Presence?",
+    "subtitle": "Tell us about your business and we'll craft a custom proposal within 24 hours.",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "company": "Company Name",
+      "phone": "Phone Number",
+      "businessType": "Business Type",
+      "message": "Tell us about your project",
+      "submit": "Send Quote Request",
+      "submitting": "Sending...",
+      "success": "Your request has been sent! We'll be in touch within 24 hours.",
+      "error": "Failed to send. Please try again."
+    }
+  },
+  "auth": {
+    "login": "Sign In",
+    "loginSubtitle": "Access your WebCraft dashboard",
+    "register": "Create Account",
+    "registerSubtitle": "Start your digital journey",
+    "email": "Email Address",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "fullName": "Full Name",
+    "company": "Company Name (optional)",
+    "phone": "Phone Number (optional)",
+    "country": "Country (optional)",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signUp": "Sign up",
+    "signIn": "Sign in",
+    "verifyEmail": "Check Your Email",
+    "verifySubtitle": "We've sent a verification link to your email address.",
+    "resendVerification": "Resend verification email",
+    "adminLogin": "Admin Portal",
+    "adminSubtitle": "Restricted access — authorized personnel only"
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "siteStatus": "Website Status",
+    "deploymentStage": "Deployment Stage",
+    "invoices": "Invoices",
+    "tickets": "Support Tickets",
+    "viewAll": "View All",
+    "newTicket": "New Ticket",
+    "status": {
+      "pending": "Pending",
+      "in_progress": "In Progress",
+      "review": "In Review",
+      "live": "Live",
+      "maintenance": "Maintenance",
+      "suspended": "Suspended"
+    },
+    "stage": {
+      "requirements": "Requirements",
+      "design": "Design",
+      "development": "Development",
+      "testing": "Testing",
+      "deployment": "Deployment",
+      "live": "Live"
+    },
+    "invoice": {
+      "status": {
+        "pending": "Pending",
+        "paid": "Paid",
+        "overdue": "Overdue",
+        "cancelled": "Cancelled"
+      }
+    },
+    "ticket": {
+      "status": {
+        "open": "Open",
+        "in_progress": "In Progress",
+        "waiting": "Waiting",
+        "resolved": "Resolved",
+        "closed": "Closed"
+      },
+      "priority": {
+        "low": "Low",
+        "medium": "Medium",
+        "high": "High",
+        "urgent": "Urgent"
+      }
+    }
+  },
+  "admin": {
+    "overview": "Overview",
+    "clients": "Clients",
+    "invoices": "Invoices",
+    "tickets": "Support Tickets",
+    "deployment": "Deployment Tracker",
+    "quotes": "Quote Requests",
+    "totalClients": "Total Clients",
+    "liveSites": "Live Sites",
+    "inProgress": "In Progress",
+    "openTickets": "Open Tickets",
+    "pendingInvoices": "Pending Invoices",
+    "revenueYTD": "Revenue YTD",
+    "newQuotes": "New Quotes"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "noData": "No data found",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "close": "Close",
+    "submit": "Submit",
+    "back": "Back",
+    "next": "Next",
+    "search": "Search"
+  }
+}
